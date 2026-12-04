@@ -81,4 +81,32 @@
 
 
 // Keep section targets clear of the persistent navigation bar.
-html { scroll-padding-top: 6rem; }
+html { scroll-padding-top: calc(var(--masthead-height, 5rem) + 1rem); }
+
+
+.project-status {
+  display: inline-block;
+  margin-left: .25rem;
+  padding: .17rem .44rem;
+  border-radius: .3rem;
+  font-size: .66em;
+  font-weight: 600;
+  line-height: 1.2;
+  vertical-align: .12em;
+  white-space: nowrap;
+
+  &--ongoing {
+    color: #185c37;
+    background-color: #d9f3e3;
+  }
+
+  &--finished {
+    color: #41474f;
+    background-color: #e9edf1;
+  }
+
+  &--upcoming {
+    color: #174a8b;
+    background-color: #dceaff;
+  }
+}

@@ -1,7 +1,7 @@
 main:
   - title: "About"
     url: /
-  - title: "Projects"
+  - title: "Research Projects"
     url: /#research-projects
   - title: "Supervision"
     url: /#phd-supervision
@@ -11,3 +11,5 @@ main:
     url: /publications/
   - title: "Student projects"
     url: /student-projects/
+  - title: "Open-source"
+    url: /#open-source

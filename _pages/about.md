@@ -14,21 +14,21 @@ I coordinate the [CUSO Inter-University Doctoral Program in Computer Science](ht
 
 ## Research projects
 
-Projects I have worked on or currently work on:
+Upcoming, ongoing, and past research projects:
 
 <ul>
-	<li><a href="https://data.snf.ch/grants/grant/10010141">SNSF CIRCULA</a>, PI (2027-2030) — <a href="https://circula.unine.ch/">Project website</a></li>
-	<li><a href="https://data.snf.ch/grants/grant/215216">SNSF P4</a>, Co-PI (2024-2028)</li>
-	<li><a href="https://www.chistera.eu/projects/redonda">CHIST-ERA REDONDA</a>, PI (2023-2026) — <a href="https://redonda-project.github.io/">Project website</a></li>
-    <li><a href="https://projects.info.uaic.ro/sceal/">CHIST-ERA SCEAL</a>  Co-PI, (2025-2027)</li>
-	<li><a href="https://vedliot.eu/">VEDLIoT</a> (2020-2023)</li>
-	<li><a href="https://data.snf.ch/grants/grant/178822">SNSF PersiST</a> (2018-2022)</li>
-	<li><a href="http://angainor.science/">ERDF Angainor</a> (2018-2021)</li>
-	<li><a href="https://www.legato-project.eu">H2020 LEGaTo</a> (2017-2020)</li>
-	<li><a href="https://www.securecloudproject.eu">H2020 SecureCloud</a> (2015-2018)</li>
-	<li><a href="http://www.safecloud-project.eu">H2020 SafeCloud</a> (2015-2018)</li>
-	<li><a href="https://data.snf.ch/grants/grant/136318">SNSF Trustworthy Cloud Storage </a> (2012-2016)</li>
-	<li><a href="https://data.snf.ch/grants/grant/127271">SNSF MistNet</a> (2010-2012)</li>
+	<li><a href="https://data.snf.ch/grants/grant/10010141">SNSF CIRCULA</a> <span class="project-status project-status--upcoming">Upcoming</span>, PI (2027-2030) — <a href="https://circula.unine.ch/">Project website</a></li>
+	<li><a href="https://data.snf.ch/grants/grant/215216">SNSF P4</a> <span class="project-status project-status--ongoing">Ongoing</span>, Co-PI (2024-2028)</li>
+	<li><a href="https://www.chistera.eu/projects/redonda">CHIST-ERA REDONDA</a> <span class="project-status project-status--ongoing">Ongoing</span>, PI (2023-2026) — <a href="https://redonda-project.github.io/">Project website</a></li>
+    <li><a href="https://projects.info.uaic.ro/sceal/">CHIST-ERA SCEAL</a> <span class="project-status project-status--ongoing">Ongoing</span>  Co-PI, (2025-2027)</li>
+	<li><a href="https://vedliot.eu/">VEDLIoT</a> <span class="project-status project-status--finished">Finished</span> (2020-2023)</li>
+	<li><a href="https://data.snf.ch/grants/grant/178822">SNSF PersiST</a> <span class="project-status project-status--finished">Finished</span> (2018-2022)</li>
+	<li><a href="http://angainor.science/">ERDF Angainor</a> <span class="project-status project-status--finished">Finished</span> (2018-2021)</li>
+	<li><a href="https://www.legato-project.eu">H2020 LEGaTo</a> <span class="project-status project-status--finished">Finished</span> (2017-2020)</li>
+	<li><a href="https://www.securecloudproject.eu">H2020 SecureCloud</a> <span class="project-status project-status--finished">Finished</span> (2015-2018)</li>
+	<li><a href="http://www.safecloud-project.eu">H2020 SafeCloud</a> <span class="project-status project-status--finished">Finished</span> (2015-2018)</li>
+	<li><a href="https://data.snf.ch/grants/grant/136318">SNSF Trustworthy Cloud Storage </a> <span class="project-status project-status--finished">Finished</span> (2012-2016)</li>
+	<li><a href="https://data.snf.ch/grants/grant/127271">SNSF MistNet</a> <span class="project-status project-status--finished">Finished</span> (2010-2012)</li>
 </ul>
 
 ## PhD supervision
@@ -108,3 +108,8 @@ Browse my publications and past Bachelor and Master student projects:
 Université de Neuchâtel, Institut d’informatique<br>
 Rue Emile-Argand 11, office B-125<br>
 CH-2000 Neuchâtel, Switzerland
+
+## Open-source
+
+- [Thunderbird Gmail Skin](https://vschiavoni.github.io/thunderbird-gmail-skin/)
+- [Kollaps](https://kollaps.dev/) — decentralized network emulation.
