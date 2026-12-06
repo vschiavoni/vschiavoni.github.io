@@ -1,5 +1,5 @@
 <h2 id="datasets">Dataset</h2>
-<p>Datasets and research artifacts indexed by <a href="https://dblp.uni-trier.de/pid/15/2850.html">DBLP</a>. Each version has its own DOI.</p>
+<p>Datasets and research artifacts indexed by <a href="https://dblp.uni-trier.de/pid/15/2850.html">DBLP</a>. Only the latest indexed version of each work is shown.</p>
 <ol id="dataset-list" class="publication-list" reversed>
 {% for dataset in site.data.publication_datasets %}
   {% assign key = dataset.doi | split: '.' | last | prepend: 'zenodo' %}

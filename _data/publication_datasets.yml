@@ -1,5 +1,5 @@
 # DBLP Data and Artifacts for Valerio Schiavoni (pid/15/2850).
-# Each version is a separate record with its own DOI.
+# Only the latest DBLP version of each work is listed.
 
 - title: "Network-Controlled Dataset of Blockchain Benchmarks for Evaluating Repeatability and Performance Predictability"
   authors:
@@ -12,42 +12,6 @@
   doi: "10.5281/zenodo.22869069"
   dblp: "https://dblp.org/rec/data/13/SchiavoniMFBP26a"
   version: "Version 7"
-
-- title: "Network-Controlled Dataset of Blockchain Benchmarks for Evaluating Repeatability and Performance Predictability"
-  authors:
-    - "Valerio Schiavoni"
-    - "Miguel Matos"
-    - "Francesco Fabris"
-    - "Marco Bernardo"
-    - "Vincenzo P. Di Perna"
-  year: 2026
-  doi: "10.5281/zenodo.22534918"
-  dblp: "https://dblp.org/rec/data/13/SchiavoniMFBP26"
-  version: "Version 5"
-
-- title: "Network-Controlled Dataset of Blockchain Benchmarks for Evaluating Repeatability and Performance Predictability"
-  authors:
-    - "Valerio Schiavoni"
-    - "Miguel Matos"
-    - "Francesco Fabris"
-    - "Marco Bernardo"
-    - "Vincenzo P. Di Perna"
-  year: 2026
-  doi: "10.5281/zenodo.21676232"
-  dblp: "https://dblp.org/rec/data/12/SchiavoniMFBP26a"
-  version: "Version 4"
-
-- title: "Network-Controlled Dataset of Blockchain Benchmarks for Evaluating Repeatability and Performance Predictability"
-  authors:
-    - "Valerio Schiavoni"
-    - "Miguel Matos"
-    - "Francesco Fabris"
-    - "Marco Bernardo"
-    - "Vincenzo P. Di Perna"
-  year: 2026
-  doi: "10.5281/zenodo.21381461"
-  dblp: "https://dblp.org/rec/data/12/SchiavoniMFBP26"
-  version: "Version 2"
 
 - title: "Seeing Through EVM Bytecode Obfuscation"
   authors:
@@ -78,16 +42,6 @@
   doi: "10.5281/zenodo.16874873"
   dblp: "https://dblp.org/rec/data/11/SakmanSS25"
 
-- title: "Seeing Through EVM Bytecode Obfuscation"
-  authors:
-    - "Pasquale De Rosa"
-    - "Pascal Felber"
-    - "Valerio Schiavoni"
-  year: 2025
-  doi: "10.5281/zenodo.16753136"
-  dblp: "https://dblp.org/rec/data/11/RosaFS25"
-  version: "Version 2"
-
 - title: "AWS All-Regions Ping dataset"
   authors:
     - "Valerio Schiavoni"
@@ -95,14 +49,6 @@
   doi: "10.5281/zenodo.15590100"
   dblp: "https://dblp.org/rec/data/11/Schiavoni25a"
   version: "Version 3"
-
-- title: "AWS All-Regions Ping dataset"
-  authors:
-    - "Valerio Schiavoni"
-  year: 2025
-  doi: "10.5281/zenodo.15590075"
-  dblp: "https://dblp.org/rec/data/11/Schiavoni25"
-  version: "Version 2"
 
 - title: "PhishingHook: Catching Phishing Ethereum Smart Contracts leveraging EVM Opcodes"
   authors:
@@ -115,18 +61,6 @@
   doi: "10.5281/zenodo.15076626"
   dblp: "https://dblp.org/rec/data/11/RosaQBFS25a"
   version: "Version 5"
-
-- title: "PhishingHook: Catching Phishing Ethereum Smart Contracts leveraging EVM Opcodes"
-  authors:
-    - "Pasquale De Rosa"
-    - "Simon Queyrut"
-    - "Yérom-David Bromberg"
-    - "Pascal Felber"
-    - "Valerio Schiavoni"
-  year: 2025
-  doi: "10.5281/zenodo.14933708"
-  dblp: "https://dblp.org/rec/data/11/RosaQBFS25"
-  version: "Version 4"
 
 - title: "Lilith: A Topology-Aware Benchmark Tool for Blockchains"
   authors:
@@ -160,15 +94,6 @@
   dblp: "https://dblp.org/rec/data/11/SchiavoniQ24c"
   version: "Version 3"
 
-- title: "ClueS Collusive Stealing Framework"
-  authors:
-    - "Valerio Schiavoni"
-    - "Simon Queyrut"
-  year: 2024
-  doi: "10.5281/zenodo.13872141"
-  dblp: "https://dblp.org/rec/data/11/SchiavoniQ24a"
-  version: "Version 2"
-
 - title: "On the Cost of Model-Serving Frameworks: An Experimental Evaluation"
   authors:
     - "Pasquale De Rosa"
@@ -176,14 +101,6 @@
   year: 2024
   doi: "10.5281/zenodo.11499446"
   dblp: "https://dblp.org/rec/data/11/RosaS24"
-
-- title: "AWS All-Regions Ping dataset"
-  authors:
-    - "Valerio Schiavoni"
-  year: 2024
-  doi: "10.5281/zenodo.11457020"
-  dblp: "https://dblp.org/rec/data/11/Schiavoni24"
-  version: "Version 1"
 
 - title: "P4CE: Consensus over RDMA at Line Speed"
   authors:
@@ -209,25 +126,6 @@
   dblp: "https://dblp.org/rec/data/11/GkikopoulosSS24"
   version: "Version artifacts-revised-feb28"
 
-- title: "ClueS Collusive Stealing Framework"
-  authors:
-    - "Valerio Schiavoni"
-    - "Simon Queyrut"
-  year: 2024
-  doi: "10.5281/zenodo.10224340"
-  dblp: "https://dblp.org/rec/data/11/SchiavoniQ24"
-  version: "Version 0.1"
-
-- title: "Data-Centric Consensus code artifacts"
-  authors:
-    - "Panagiotis Gkikopoulos"
-    - "Josef Spillner"
-    - "Valerio Schiavoni"
-  year: 2023
-  doi: "10.5281/zenodo.10444934"
-  dblp: "https://dblp.org/rec/data/11/GkikopoulosSS23"
-  version: "Version artifacts-revised-dec23"
-
 - title: "EdgeTune: Inference-Aware Hyperparameter Tuning"
   authors:
     - "Isabelly Rocha"
@@ -235,26 +133,6 @@
   year: 2022
   doi: "10.5281/zenodo.7346345"
   dblp: "https://dblp.org/rec/data/11/RochaS22"
-
-- title: "Data-Centric Consensus code artifacts"
-  authors:
-    - "Panagiotis Gkikopoulos"
-    - "Josef Spillner"
-    - "Valerio Schiavoni"
-  year: 2022
-  doi: "10.5281/zenodo.7288372"
-  dblp: "https://dblp.org/rec/data/11/GkikopoulosSS22a"
-  version: "Version accepted-revised-nov22"
-
-- title: "Data-Centric Consensus code artifacts"
-  authors:
-    - "Panagiotis Gkikopoulos"
-    - "Josef Spillner"
-    - "Valerio Schiavoni"
-  year: 2022
-  doi: "10.5281/zenodo.5835876"
-  dblp: "https://dblp.org/rec/data/11/GkikopoulosSS22"
-  version: "Version accepted"
 
 - title: "Heterogeneous Hardware Support in Docker Images"
   authors:
@@ -265,13 +143,3 @@
   doi: "10.5281/zenodo.4550471"
   dblp: "https://dblp.org/rec/data/11/GkikopoulosSS21a"
   version: "Version 2"
-
-- title: "Heterogeneous Hardware Support in Docker Images"
-  authors:
-    - "Panagiotis Gkikopoulos"
-    - "Valerio Schiavoni"
-    - "Josef Spillner"
-  year: 2021
-  doi: "10.5281/zenodo.4531795"
-  dblp: "https://dblp.org/rec/data/11/GkikopoulosSS21"
-  version: "Version 1"
