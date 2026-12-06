@@ -1,0 +1,29 @@
+<h2 id="datasets">Dataset</h2>
+<p>Datasets and research artifacts indexed by <a href="https://dblp.uni-trier.de/pid/15/2850.html">DBLP</a>. Each version has its own DOI.</p>
+<ol id="dataset-list" class="publication-list" reversed>
+{% for dataset in site.data.publication_datasets %}
+  {% assign key = dataset.doi | split: '.' | last | prepend: 'zenodo' %}
+  {% assign authors = dataset.authors | join: ' and ' | replace: '&', '\&' %}
+  {% assign title = dataset.title | replace: '&', '\&' | replace: '_', '\_' | replace: '%', '\%' | replace: '#', '\#' %}
+  {% capture bibtex -%}
+@misc{ {{- key }},
+  author = { {{- authors -}} },
+  title = {{ "{{" }}{{ title }}{{ "}}" }},
+  year = { {{- dataset.year -}} },
+  howpublished = {Zenodo},
+  doi = { {{- dataset.doi -}} },
+  {% if dataset.version -%}
+  note = { {{- dataset.version -}} },
+  {% endif -%}
+  url = {https://doi.org/{{ dataset.doi }}}
+}
+  {%- endcapture %}
+  <li>
+    {{ dataset.authors | join: ', ' | escape }}<br>
+    <b><a href="https://doi.org/{{ dataset.doi | escape }}">{{ dataset.title | escape }}</a></b><br>
+    Zenodo, {{ dataset.year }}{% if dataset.version %} · {{ dataset.version | escape }}{% endif %} ·
+    <a href="{{ dataset.dblp | escape }}">DBLP record</a>
+    {% include publication-bibtex.html bibtex=bibtex %}
+  </li>
+{% endfor %}
+</ol>

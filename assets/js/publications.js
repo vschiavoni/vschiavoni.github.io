@@ -28,8 +28,8 @@
       if (matches) visible += 1;
     });
     document.getElementById('publication-status').textContent = query
-      ? visible + ' of ' + entries.length + ' publications match.'
-      : entries.length + ' publications.';
+      ? visible + ' of ' + entries.length + ' entries match.'
+      : entries.length + ' entries.';
   });
 
   function selectCitation(code, status) {

@@ -11,8 +11,8 @@ redirect_from:
 <p>You can also find my publications on <a href="https://dblp.uni-trier.de/pers/hd/s/Schiavoni:Valerio.html">DBLP</a>, <a href="https://scholar.google.com/citations?hl=en&amp;user=sDtC96AAAAAJ">Google Scholar</a>, and <a href="https://www.researchgate.net/profile/Valerio_Schiavoni">ResearchGate</a>.</p>
 <p><strong>Copyright notice:</strong> This material is provided to facilitate the timely dissemination of scholarly and technical work. Copyright and all associated rights remain with the authors or other copyright holders. Anyone accessing or copying this material must comply with the terms and restrictions imposed by the relevant copyright holder. In most cases, these works may not be redistributed or reposted without explicit permission.</p>
 <p>To request a copy of a publication that is not available on this page, please <a href="mailto:valerio.schiavoni@unine.ch">contact me by email</a>.</p>
-<nav aria-label="Publication categories"><a href="#confs">Conferences and workshops</a> · <a href="#journals">Journals</a> · <a href="#posters">Posters and technical reports</a> · <a href="#national">National conferences</a> · <a href="#phd">PhD thesis</a></nav>
-<p><label for="publication-search">Search all publications</label><br>
+<nav aria-label="Publication categories"><a href="#confs">Conferences and workshops</a> · <a href="#journals">Journals</a> · <a href="#posters">Posters and technical reports</a> · <a href="#national">National conferences</a> · <a href="#phd">PhD thesis</a> · <a href="#datasets">Dataset</a></nav>
+<p><label for="publication-search">Search publications and datasets</label><br>
 <input type="search" id="publication-search" placeholder="Title, author, venue, or year" aria-controls="publication-results" style="width: 100%; max-width: 32em;">
 <span id="publication-status" role="status" aria-live="polite"></span></p>
 <div id="publication-results">
@@ -185,5 +185,7 @@ redirect_from:
 <ul id="thesis-list" class="publication-list">
 <li>Valerio Schiavoni.<br> <b>Topology-aware protocols, tools and applications for large-scale distributed systems.</b> PhD Thesis, University of Neuchatel, 2014. <br><a href="http://doc.rero.ch/record/210035/files/00002388.pdf">PDF</a><br> <span> JAACS Best Thesis Award 2014 <a href="https://www.jointalumni.ch/wp-content/uploads/sites/5/2014/12/aushang_jaacs_awards_2014_e.pdf">link</a> <br></span> <span> Prix Acadèmique des MINT 2014 <a href="http://www.unine.ch/files/live/sites/unine/files/Universite/Evenements/remise_diplomes/archives/RD_2014_prix_academiques.pdf">link</a> <br></span> {% include publication-bibtex.html key="schiavoni2014topologyaware" %}</li>
 </ul>
+
+{% include publication-datasets.html %}
 </div>
 <script src="{{ "/assets/js/publications.js" | relative_url }}" defer></script>
