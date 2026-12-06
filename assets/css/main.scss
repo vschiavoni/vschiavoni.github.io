@@ -64,10 +64,42 @@
 
 
 .publication-list {
-  > li { margin-bottom: 1.25em; overflow-wrap: anywhere; }
+  > li { font-size: .92em; margin-bottom: 1.25em; overflow-wrap: anywhere; }
   > li[hidden] { display: none; }
 }
 #publication-status { display: block; margin-top: .5em; font-size: .85em; }
+
+.publication-bibtex {
+  margin-top: .35em;
+  font-size: .85em;
+
+  summary {
+    cursor: pointer;
+    color: $masthead-link-color-hover;
+    width: fit-content;
+  }
+
+  pre {
+    margin: .5em 0;
+    padding: .75em;
+    border: 1px solid $border-color;
+    border-radius: $border-radius;
+    background: $code-background-color;
+    white-space: pre-wrap;
+  }
+
+  &__source {
+    margin: .5em 0;
+  }
+
+  &__status {
+    margin-left: .5em;
+  }
+
+  button[hidden] {
+    display: none;
+  }
+}
 
 
 #student-projects {

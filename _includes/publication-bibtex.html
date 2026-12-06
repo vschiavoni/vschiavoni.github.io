@@ -1,0 +1,12 @@
+{%- assign citation = site.data.publication_bibtex[include.key] -%}
+{%- if citation %}
+<details class="publication-bibtex">
+  <summary>BibTeX</summary>
+  {% if citation.source == 'listing' %}
+    <p class="publication-bibtex__source">Citation based on the details listed here.</p>
+  {% endif %}
+  <pre><code>{{ citation.bibtex | escape }}</code></pre>
+  <button class="btn btn--inverse" type="button" data-copy-bibtex hidden>Copy BibTeX</button>
+  <span class="publication-bibtex__status" role="status"></span>
+</details>
+{%- endif -%}
