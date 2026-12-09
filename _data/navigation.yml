@@ -9,6 +9,8 @@ main:
     url: /#academic-service
   - title: "Publications"
     url: /publications/
+  - title: "Teaching"
+    url: /teaching/
   - title: "Student projects"
     url: /student-projects/
   - title: "Open-source"
