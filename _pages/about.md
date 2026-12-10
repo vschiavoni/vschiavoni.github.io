@@ -114,3 +114,4 @@ CH-2000 Neuchâtel, Switzerland
 - [Thunderbird Gmail Skin](https://vschiavoni.github.io/thunderbird-gmail-skin/)
 - [Kollaps](https://kollaps.dev/) — decentralized network emulation.
 - [SplayNet](https://github.com/splay-project/splay) — distributed user-space topology emulation.
+- [JeSsi-Bench](https://github.com/vschiavoni/jessi-bench) — benchmarking tool for IoT-friendly JavaScript engines.
