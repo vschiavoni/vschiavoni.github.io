@@ -103,11 +103,11 @@ Browse my publications and past Bachelor and Master student projects:
 
 ## Open-source
 
-- [Thunderbird Gmail Skin](https://vschiavoni.github.io/thunderbird-gmail-skin/)
+- [Thunderbird Gmail Skin](https://vschiavoni.github.io/thunderbird-gmail-skin/) — a Gmail-style interface for Thunderbird with labels, conversation view, and snooze.
 - [Kollaps](https://kollaps.dev/) — decentralized network emulation.
 - [SplayNet](https://github.com/splay-project/splay) — distributed user-space topology emulation.
 - [JeSsi-Bench](https://github.com/vschiavoni/jessi-bench) — benchmarking tool for IoT-friendly JavaScript engines.
-- [Decrobat](https://vschiavoni.github.io/decrobat/)
+- [Decrobat](https://vschiavoni.github.io/decrobat/) — a macOS menu bar app that removes the “Open in Acrobat” warning from PDF forms.
 
 ## Contact
 

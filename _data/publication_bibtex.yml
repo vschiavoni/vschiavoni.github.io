@@ -14,28 +14,45 @@ vialar2027inseverableunikernel:
     }
 
 sakman2026criticallook:
-  source: listing
+  source: supplied
   bibtex: |-
-    @inproceedings{sakman2026criticallook,
-      author = {Mehmet Cihan Sakman and Julian Deutsch and Valerio Schiavoni and Josef Spillner and Ronny Seiger and Olaf Zimmermann},
-      title = {{A Critical Look on Evolving Sustainable Software in the Cyber-Physical Computing Continuum}},
-      booktitle = {Proceedings of Mid4CC '26},
+    @inproceedings{10.1145/3861040.3862558,
+      author = {Sakman, Mehmet Cihan and Deutsch, Julian and Schiavoni, Valerio and Spillner, Josef and Seiger, Ronny and Zimmermann, Olaf},
+      title = {A Critical Look on Evolving Sustainable Software in the Cyber-Physical Computing Continuum},
       year = {2026},
-      url = {https://mid4cc.netsons.org/2026/index.html},
-      note = {To appear}
+      isbn = {9798400731051},
+      publisher = {Association for Computing Machinery},
+      address = {New York, NY, USA},
+      url = {https://doi.org/10.1145/3861040.3862558},
+      doi = {10.1145/3861040.3862558},
+      abstract = {Computing continuums have recently been proposed as a suitable abstraction layer for cyber-physical systems that blend computational heterogeneity with diverse computing conditions in the physical world. We take a closer look at the resulting Cyber-Physical Computing Continuum (CPCC) and its support for non-functional requirements, especially sustainability concerns. Taking the perspective of a software engineer, we follow a cyber-physical application from SysML v2 design models through generated TOSCA service templates to deployment, and assess the current state of technology around SysML, TOSCA, and Kubernetes. We find a number of deficiencies on the path from design to deployment, anchored in design limitations as well as maturity issues of existing tooling: the evaluated TOSCA orchestrators cannot ingest the generated templates and do not evaluate their adaptation conditions at runtime, and Kubernetes needs additional layers to react to physical conditions. We therefore argue for the introduction of more intelligent orchestration frameworks that allow dynamic adjustments to external sustainability factors such as power consumption and heat, and outline the necessary construction principles.},
+      booktitle = {Proceedings of the 4th ACM International Workshop on Middleware for the Computing Continuum},
+      pages = {7–12},
+      numpages = {6},
+      keywords = {TOSCA, Kubernetes, NFR, Sustainability},
+      location = {Tarragona, Spain},
+      series = {Mid4CC '26}
     }
 
 yuhala2026pimcache:
-  source: crossref
+  source: supplied
   bibtex: |-
-    @inproceedings{yuhala2026pimcache,
+    @inproceedings{10.1145/3801927.3810462,
       author = {Yuhala, Peterson and Mwaisela, Mpoki and Felber, Pascal and Schiavoni, Valerio},
-      title = {{PIM-CACHE: High-Efficiency Content-Aware Copy for Processing-In-Memory}},
-      booktitle = {Proceedings of the 27th International Middleware Conference},
+      title = {PIM-CACHE: High-Efficiency Content-Aware Copy for Processing-In-Memory},
       year = {2026},
-      pages = {15--27},
-      publisher = {ACM},
-      doi = {10.1145/3801927.3810462}
+      isbn = {9798400726217},
+      publisher = {Association for Computing Machinery},
+      address = {New York, NY, USA},
+      url = {https://doi.org/10.1145/3801927.3810462},
+      doi = {10.1145/3801927.3810462},
+      abstract = {Processing-in-memory (PIM) architectures bring computation closer to data, reducing the processor-memory transfer bottleneck in traditional processor-centric designs. Novel hardware solutions, such as UPMEM's in-memory processing technology, achieve this by integrating low-power DRAM processing units (DPUs) into memory DIMMs, enabling massive parallelism and improved memory bandwidth. However, paradoxically, these PIM architectures introduce mandatory coarse-grained data transfers between host DRAM and DPUs, which often become the new bottleneck. We present PIM-CACHE, a lightweight data staging layer that dynamically eliminates redundant data transfers to PIM DPUs by exploiting workload similarity, achieving content-aware copy (CAC). We evaluate PIM-CACHE on both synthetic workloads and real-world genome datasets, demonstrating its effectiveness in reducing PIM data transfer overhead.},
+      booktitle = {Proceedings of the 27th International Middleware Conference},
+      pages = {15–27},
+      numpages = {13},
+      keywords = {processing-in-memory, data deduplication, content-aware copy},
+      location = {Tarragona, Spain},
+      series = {Middleware '26}
     }
 
 barbieru2026exploringpower:
@@ -1606,6 +1623,7 @@ bresciaforthcomingtrueprotection:
       author = {Lorenzo Brescia and Iacopo Colonnelli and Alberto Mulone and Valerio Schiavoni and Pascal Felber and Marco Aldinucci},
       title = {{TRUE Protection of Scientific Workflows}},
       journal = {Future Generation Computer Systems},
+      doi = {10.1016/j.future.2026.108973},
       note = {To appear}
     }
 
