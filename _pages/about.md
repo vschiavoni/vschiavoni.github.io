@@ -101,14 +101,6 @@ Browse my publications and past Bachelor and Master student projects:
 - [Publications]({{ '/publications/' | relative_url }})
 - [Student projects]({{ '/student-projects/' | relative_url }})
 
-## Contact
-
-[valerio.schiavoni@unine.ch](mailto:valerio.schiavoni@unine.ch)
-
-Université de Neuchâtel, Institut d’informatique<br>
-Rue Emile-Argand 11, office B-125<br>
-CH-2000 Neuchâtel, Switzerland
-
 ## Open-source
 
 - [Thunderbird Gmail Skin](https://vschiavoni.github.io/thunderbird-gmail-skin/)
@@ -116,3 +108,11 @@ CH-2000 Neuchâtel, Switzerland
 - [SplayNet](https://github.com/splay-project/splay) — distributed user-space topology emulation.
 - [JeSsi-Bench](https://github.com/vschiavoni/jessi-bench) — benchmarking tool for IoT-friendly JavaScript engines.
 - [Decrobat](https://vschiavoni.github.io/decrobat/)
+
+## Contact
+
+[valerio.schiavoni@unine.ch](mailto:valerio.schiavoni@unine.ch)
+
+Université de Neuchâtel, Institut d’informatique<br>
+Rue Emile-Argand 11, office B-125<br>
+CH-2000 Neuchâtel, Switzerland

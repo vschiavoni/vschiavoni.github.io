@@ -15,3 +15,5 @@ main:
     url: /student-projects/
   - title: "Open-source"
     url: /#open-source
+  - title: "Contacts"
+    url: /#contact
