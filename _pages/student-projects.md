@@ -13,6 +13,11 @@ redirect_from:
             <p>The projects span systems, security, distributed systems, confidential computing, WebAssembly, blockchain, cloud computing, machine learning and related areas.</p>
         </div>
 
+        <h2 class="project-year" id="projects-2027">2027</h2>
+<div class="project-entry">
+    <div class="project-title">Interactive Visualisation of Time-Bounded Digital Claims</div>
+    <div class="project-meta"><span class="degree">BSc</span> &mdash; Vania Piller &mdash; University of Fribourg, Switzerland</div>
+</div>
         <h2 class="project-year" id="projects-2026">2026</h2>
 <div class="project-entry">
     <div class="project-title">Evaluating the Resilience of CometBFT</div>
